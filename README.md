@@ -242,6 +242,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/Adarsh165787/DSA/tree/master/0062-unique-paths) |
 | [0231-power-of-two](https://github.com/Adarsh165787/DSA/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Adarsh165787/DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Adarsh165787/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/Adarsh165787/DSA/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adarsh165787/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -508,4 +509,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Adarsh165787/DSA/tree/master/0347-top-k-frequent-elements) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Adarsh165787/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
